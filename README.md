@@ -1,0 +1,4 @@
+# Omarchy Config
+
+### Setup
+
