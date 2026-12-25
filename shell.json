@@ -98,7 +98,8 @@
       "omacalc",
       "omawrite"
     ],
-    "position": "bottom"
+    "position": "bottom",
+    "visibility": "off"
   },
   "idle": {
     "lock": 300,
